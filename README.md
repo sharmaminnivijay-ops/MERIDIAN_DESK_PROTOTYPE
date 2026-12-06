@@ -2,16 +2,6 @@
 
 A frontend-only React + Vite prototype for a campus department management portal, including Admin, Faculty, and Student role previews and a secure QR attendance workflow concept.
 
-## Run locally
-1. Install Node.js (LTS).
-2. Extract this project folder.
-3. Open a terminal in the folder.
-4. Run:
-   ```bash
-   npm install
-   npm run dev
-   ```
-5. Open the localhost URL printed by Vite.
 
 ## Prototype functionality
 - Switch between Admin, Faculty, Student preview roles
