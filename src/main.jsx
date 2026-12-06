@@ -4,9 +4,9 @@ import { LayoutDashboard, QrCode, Users, BookOpen, ChartColumn, Bell, Search, Me
 import './style.css';
 
 const initialStudents = [
-  {name:'Sanskriti Yadav', roll:'EA24', course:'BTECH · Year 3', attendance:75, status:'Active'},
-  {name:'Nancy Hardia', roll:'EA18', course:'BTECH · Year 3', attendance:85, status:'Active'},
-  {name:'Bhumika Sharma', roll:'EA08', course:'BTECH · Year 3', attendance:70, status:'Active'},
+  {name:'Sanskriti Yadav', roll:'EA24', course:'BTECH · Year 3', attendance:85, status:'Active'},
+  {name:'Nancy Hardia', roll:'EA18', course:'BTECH · Year 3', attendance:80, status:'Active'},
+  {name:'Bhumika Sharma', roll:'EA08', course:'BTECH · Year 3', attendance:75, status:'Active'},
   {name:'Tanvi Gupta', roll:'EA29', course:'BTECH · Year 3', attendance:56, status:'Active'},
 ];
 const navItems = [
