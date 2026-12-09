@@ -4,7 +4,7 @@
 A frontend-only React + Vite prototype for a campus department management portal, including Admin, Faculty, and Student role previews and a secure QR attendance workflow concept.
 
 
-## Prototype functionality
+## PROTOTYPE FUNCTIONALITY
 - Switch between Admin, Faculty, Student preview roles
 - Dashboard cards and overview screens
 - Navigation for Dashboard, QR Attendance, Students, Courses, Reports
