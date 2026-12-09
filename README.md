@@ -1,5 +1,5 @@
 
-# Campus Department Management System Prototype
+# CAMPUS DEPARTMENT MANAGEMENT SYSTEM Prototype
 
 A frontend-only React + Vite prototype for a campus department management portal, including Admin, Faculty, and Student role previews and a secure QR attendance workflow concept.
 
